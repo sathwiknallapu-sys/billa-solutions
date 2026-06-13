@@ -1,0 +1,11 @@
+Q: How many books can I borrow?
+A: Students may borrow up to 3 books.
+
+Q: What is the fine?
+A: ₹5 per day after due date.
+
+Q: Can books be renewed?
+A: Yes. One renewal is allowed.
+
+Q: What happens if a book is lost?
+A: The lost book must be replaced.

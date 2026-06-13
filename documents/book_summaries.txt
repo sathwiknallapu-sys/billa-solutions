@@ -1,0 +1,14 @@
+Python Basics:
+An introductory book covering Python programming fundamentals.
+
+Machine Learning:
+A beginner-friendly introduction to machine learning concepts and algorithms.
+
+Deep Learning:
+Explains neural networks, CNNs, and modern deep learning techniques.
+
+Database Systems:
+Covers relational databases, SQL, normalization, and transactions.
+
+Data Structures:
+Introduces arrays, linked lists, stacks, queues, trees, and graphs.
